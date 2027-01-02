@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/0560-subarray-sum-equals-k) |
 | [0792-number-of-matching-subsequences](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/0792-number-of-matching-subsequences) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/1796-second-largest-digit-in-a-string) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3731-find-missing-elements](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/3731-find-missing-elements) |
 ## String
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/0940-distinct-subsequences-ii) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/1616-split-two-strings-to-make-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/1796-second-largest-digit-in-a-string) |
 | [2942-find-words-containing-character](https://github.com/Shoba006/leetcode-solutions-shoba/tree/master/2942-find-words-containing-character) |
 ## Queue
 |  |
